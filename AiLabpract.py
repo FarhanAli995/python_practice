@@ -23,6 +23,8 @@
 # print(l[3])
 # print(l[4])
 
+# ............................................................................................
+
 marks = int(input("enter your marks: "))
 
 if marks >= 90:
@@ -36,8 +38,11 @@ elif marks >= 70:
 
 elif marks >= 60:
     print("D grade")
+
+elif marks >= 50:
+    print("E grade")    
 else:
-    print("Fail")
+    print("fail")
 
 
 
